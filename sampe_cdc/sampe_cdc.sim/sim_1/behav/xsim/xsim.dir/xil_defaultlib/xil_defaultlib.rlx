@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/kaki/Github/frq_div/rtl/div_by_n_50_duty.vhd,1770575969,vhdl,/home/kaki/Github/frq_div/rtl/top.vhd,,,div_by_n_50_duty,,,,,,,,
+/home/kaki/Github/frq_div/rtl/filter.vhd,1770579777,vhdl,/home/kaki/Github/frq_div/rtl/top.vhd,,,filter,,,,,,,,
+/home/kaki/Github/frq_div/rtl/re_detect.vhd,1770579777,vhdl,/home/kaki/Github/frq_div/rtl/top.vhd,,,re_detect,,,,,,,,
+/home/kaki/Github/frq_div/rtl/sync_2ff.vhd,1770579797,vhdl,/home/kaki/Github/frq_div/rtl/top.vhd,,,sync_2ff,,,,,,,,
+/home/kaki/Github/frq_div/rtl/top.vhd,1770583172,vhdl,/home/kaki/Github/frq_div/sim/tb_top.vhd,,,top,,,,,,,,
+/home/kaki/Github/frq_div/sim/tb_top.vhd,1770583848,vhdl,,,,tb_top,,,,,,,,

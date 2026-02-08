@@ -1,0 +1,11 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../rtl/div_by_n_50_duty.vhd" \
+"../../../../../rtl/filter.vhd" \
+"../../../../../rtl/re_detect.vhd" \
+"../../../../../rtl/sync_2ff.vhd" \
+"../../../../../rtl/top.vhd" \
+"../../../../../sim/tb_top.vhd" \
+
+# Do not sort compile order
+nosort

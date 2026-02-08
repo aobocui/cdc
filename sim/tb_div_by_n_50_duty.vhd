@@ -9,7 +9,7 @@ entity tb_div_by_n_50_duty is
 end entity tb_div_by_n_50_duty;
 
 architecture bench of tb_div_by_n_50_duty is
-  constant CLK_PERIOD : time := 10 ns;  -- 100 MHz
+  constant CLK_PERIOD : time := 1 us;  -- 1 MHz
 
   signal ACLK    : std_logic := '0';
   signal ARESETn : std_logic := '0';
@@ -17,7 +17,7 @@ architecture bench of tb_div_by_n_50_duty is
 
   component div_by_n_50_duty is
     generic(
-      even_div_g : boolean := true;  
+      even_div_g : boolean := true;
       n_g        : integer := 1; -- div 2*n_g when even_div_g is true. div 2*n_g + 1 when even_div_g is false
       cnt_width_g: integer := 2
     );
@@ -30,9 +30,9 @@ architecture bench of tb_div_by_n_50_duty is
 begin
   dut : div_by_n_50_duty
     generic map(
-      even_div_g  => false,
+      even_div_g  => true,
       n_g         => 1,
-      cnt_width_g => 2
+      cnt_width_g => 1
     )
     port map (
       ACLK    => ACLK,
